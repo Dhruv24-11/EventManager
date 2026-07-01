@@ -1,0 +1,155 @@
+[
+  {
+    "id": "evt_001",
+    "title": "Tech Conclave 2026",
+    "sub_title": "Exploring the Future of Technology",
+    "event_type": "everyone",
+    "is_company_required": false,
+    "description": "A gathering of developers, designers and innovators to explore the future of technology through talks, workshops and networking sessions.",
+    "banner_media_id": "banner_001",
+    "start_date": "2026-08-12",
+    "end_date": "2026-08-13",
+    "schedules": [
+      {
+        "date": "2026-08-12",
+        "start_time": "10:00:00",
+        "end_time": "13:00:00",
+        "description": "Morning Keynote Speech"
+      },
+      {
+        "date": "2026-08-12",
+        "start_time": "14:00:00",
+        "end_time": "17:00:00",
+        "description": "Afternoon Panel Discussion"
+      },
+      {
+        "date": "2026-08-13",
+        "start_time": "09:00:00",
+        "end_time": "12:00:00",
+        "description": "Hands-on Workshop"
+      }
+    ],
+    "imageUri": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400",
+    "walletColor": "#0B3158"
+  },
+  {
+    "id": "evt_002",
+    "title": "Startup Pitch Night",
+    "sub_title": "Where Founders Meet Investors",
+    "event_type": "everyone",
+    "is_company_required": true,
+    "description": "Early-stage founders pitch their ideas to a panel of investors and mentors. Company registration required for participation.",
+    "banner_media_id": "banner_002",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-20",
+    "schedules": [
+      {
+        "date": "2026-08-20",
+        "start_time": "18:00:00",
+        "end_time": "19:30:00",
+        "description": "Founder Pitches — Round 1"
+      },
+      {
+        "date": "2026-08-20",
+        "start_time": "19:45:00",
+        "end_time": "21:00:00",
+        "description": "Investor Q&A and Networking"
+      }
+    ],
+    "imageUri": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400",
+    "walletColor": "#007236"
+  },
+  {
+    "id": "evt_003",
+    "title": "Design Systems Workshop",
+    "sub_title": "Build Scalable UI from the Ground Up",
+    "event_type": "internal",
+    "is_company_required": true,
+    "description": "Hands-on workshop covering design tokens, component libraries and scalable UI systems. Internal employees only.",
+    "banner_media_id": "banner_003",
+    "start_date": "2026-09-02",
+    "end_date": "2026-09-02",
+    "schedules": [
+      {
+        "date": "2026-09-02",
+        "start_time": "10:00:00",
+        "end_time": "12:30:00",
+        "description": "Design Tokens & Theming"
+      },
+      {
+        "date": "2026-09-02",
+        "start_time": "13:30:00",
+        "end_time": "16:00:00",
+        "description": "Component Library Deep Dive"
+      }
+    ],
+    "imageUri": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=400",
+    "walletColor": "#0B3158"
+  },
+  {
+    "id": "evt_004",
+    "title": "AI & ML Summit",
+    "sub_title": "Applied Intelligence at Scale",
+    "event_type": "everyone",
+    "is_company_required": false,
+    "description": "Deep dives into machine learning research, applied AI, and industry case studies from leading practitioners.",
+    "banner_media_id": "banner_004",
+    "start_date": "2026-09-15",
+    "end_date": "2026-09-16",
+    "schedules": [
+      {
+        "date": "2026-09-15",
+        "start_time": "09:00:00",
+        "end_time": "12:00:00",
+        "description": "Keynote: State of AI in 2026"
+      },
+      {
+        "date": "2026-09-15",
+        "start_time": "13:00:00",
+        "end_time": "17:00:00",
+        "description": "ML Model Deployment Workshop"
+      },
+      {
+        "date": "2026-09-16",
+        "start_time": "10:00:00",
+        "end_time": "13:00:00",
+        "description": "Industry Case Studies Panel"
+      }
+    ],
+    "imageUri": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400",
+    "walletColor": "#007236"
+  },
+  {
+    "id": "evt_005",
+    "title": "Open Source Hack Day",
+    "sub_title": "Code Together, Build Together",
+    "event_type": "everyone",
+    "is_company_required": false,
+    "description": "A full day of collaborative coding on open source projects. All skill levels welcome — bring your laptop and ideas.",
+    "banner_media_id": "banner_005",
+    "start_date": "2026-09-28",
+    "end_date": "2026-09-28",
+    "schedules": [
+      {
+        "date": "2026-09-28",
+        "start_time": "09:00:00",
+        "end_time": "12:00:00",
+        "description": "Project Kickoff & Team Formation"
+      },
+      {
+        "date": "2026-09-28",
+        "start_time": "12:00:00",
+        "end_time": "18:00:00",
+        "description": "Hacking Session"
+      },
+      {
+        "date": "2026-09-28",
+        "start_time": "18:00:00",
+        "end_time": "19:00:00",
+        "description": "Demo & Prize Ceremony"
+      }
+    ],
+    "imageUri": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400",
+    "walletColor": "#0B3158"
+  }
+] 
